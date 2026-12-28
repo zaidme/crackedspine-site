@@ -227,7 +227,7 @@ img { max-width: 100%; display: block; }
 @media (max-width: 520px) { .friend-points { grid-template-columns: 1fr; } }
 
 /* Definition opener: a dictionary entry that comes into focus, above the hero headline */
-.definition { position: relative; max-width: 500px; margin: 0 auto clamp(28px, 4vh, 44px); text-align: left; padding: 16px 22px 18px; border-left: 2px solid var(--foreground); background: color-mix(in srgb, var(--card) 70%, transparent); border-radius: 0 16px 16px 0; }
+.definition { position: relative; max-width: 500px; margin: 0 auto clamp(28px, 4vh, 44px); text-align: left; padding: 16px 22px 18px; border-left: 2px solid var(--foreground); background: color-mix(in srgb, var(--wash) 85%, transparent); border-radius: 0 16px 16px 0; }
 .definition p { margin: 0; }
 .def-head { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 12px; }
 .def-head dfn { font-style: normal; font-size: clamp(26px, 3.2vw, 32px); line-height: 1.1; }

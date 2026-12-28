@@ -15,7 +15,7 @@ const faqs = [
   { q: "Are premium voices or making my own voice part of Plus?", a: "Not yet. They're what we're working on next, and we'll say clearly what they cost before they're available. Today, Plus is unlimited Cracked Spine voices." },
   { q: "Do my friends need Plus?", a: "No. Friends and the leaderboard are free for everyone, on every plan." },
   { q: "What can my friends see?", a: "Your name, username, and your totals: minutes read, books finished and your streak. Never the titles you're reading, your highlights or your notes." },
-  { q: "Can I use books from Kindle or Audible?", a: "Cracked Spine opens DRM-free EPUB, PDF and text files. Books locked to another store's app can't be opened, but you can bring your reading history over from Kobo and Libby, and read your saved Instapaper articles." },
+  { q: "Can I use books from Kindle or Audible?", a: "Cracked Spine opens DRM-free EPUB, PDF and text files. Books locked to another store's app can't be opened, but you can sync your reading progress from a Kobo and read your saved Instapaper articles." },
   { q: "How do I cancel?", a: "In the iPhone Settings app: tap your name, then Subscriptions, then Cracked Spine Plus. Cancel at least 24 hours before it renews and you keep Plus until the end of the period." },
 ];
 
