@@ -30,7 +30,7 @@ export default function Home() {
           <div className="fade-in" style={{ animationDelay: "0.9s" }}><Buddy species="fox" mood="reading" className="hero-buddy" bob size={160} /></div>
           <h1 className="display"><FocusWords text="Read the books you own, out loud." mark="loud" /></h1>
           <p className="sub muted fade-in" style={{ animationDelay: "1.1s" }}>
-            An iPhone reader for your EPUBs, PDFs and text files, with lifelike narration, streaks, friends, and a small buddy in the margins.
+            An iPhone reader for your EPUBs, PDFs and text files, with lifelike narration, streaks, friends to race, and a small buddy in the margins.
           </p>
           <div className="cta fade-in" style={{ animationDelay: "1.3s" }} id="get">
             <span className="btn btn-primary" aria-disabled>Coming soon to the App Store</span>
@@ -107,27 +107,45 @@ export default function Home() {
               </div>
             </Reveal>
 
-            <Reveal className="feature flip">
-              <div>
-                <h3 className="display">Read with friends</h3>
-                <p>Add friends with a code and see who read the most this week. Only totals are shared: minutes, books finished and streaks, never what you're reading.</p>
-                <ul>
-                  <li>A weekly leaderboard</li>
-                  <li>Totals from every app you read in</li>
-                  <li>Your buddy has opinions about your rank</li>
-                </ul>
-              </div>
-              <div className="page-card" aria-hidden style={{ marginTop: 40 }}>
-                <Buddy species="fox" mood="sulking" className="buddy-perch" />
-                <span className="bubble" style={{ top: -44, right: 100 }}>Second place. Again.</span>
-                <div className="leader">
-                  <div><span className="rank">1</span><span className="face">☺</span>Maya<span className="mins">6h 40m</span></div>
-                  <div><span className="rank">2</span><span className="face">◡</span>You<span className="mins">5h 12m</span></div>
-                  <div><span className="rank">3</span><span className="face">˘</span>Theo<span className="mins">3h 05m</span></div>
-                </div>
-              </div>
-            </Reveal>
           </div>
+        </section>
+
+        <section className="section friends" id="friends">
+          <Reveal>
+            <p className="eyebrow">Read with friends</p>
+            <h2 className="display h2">Reading is better with a little competition.</h2>
+            <p className="lede">Add your friends and race them through the week. Every minute you read counts, and your buddy keeps score with plenty of opinions.</p>
+          </Reveal>
+          <Reveal className="friends-grid">
+            <div className="page-card friends-board" aria-hidden>
+              <Buddy species="fox" mood="cheering" className="buddy-perch" />
+              <span className="bubble" style={{ top: -46, right: 104 }}>You're catching Maya!</span>
+              <div className="seg"><span className="on">This week</span><span>All time</span><span>Streak</span><span>Books</span></div>
+              <div className="leader">
+                <div><span className="rank">1</span><span className="face">☺</span>Maya<span className="mins">6h 40m</span></div>
+                <div className="me"><span className="rank">2</span><span className="face">◡</span>You<span className="mins">6h 12m</span></div>
+                <div><span className="rank">3</span><span className="face">˘</span>Theo<span className="mins">3h 05m</span></div>
+                <div><span className="rank">4</span><span className="face">ᵔ</span>Priya<span className="mins">2h 48m</span></div>
+              </div>
+            </div>
+            <div className="friends-side">
+              <div className="invite" aria-hidden>
+                <p className="eyebrow" style={{ margin: 0 }}>Your friend code</p>
+                <b>7F3A9C2E</b>
+                <span className="btn btn-primary btn-small">Share code</span>
+              </div>
+              <div className="friend-points">
+                <div><h3>Add with a code</h3><p>Share your code by message. Nobody can find you unless you give it to them.</p></div>
+                <div><h3>Four ways to win</h3><p>This week, all time, longest streak or most books finished.</p></div>
+                <div><h3>Only totals are shared</h3><p>Friends see minutes, books and streaks. Never titles, highlights or notes.</p></div>
+                <div><h3>A buddy with opinions</h3><p>It cheers when you take the lead and sulks when you slip to second.</p></div>
+              </div>
+            </div>
+          </Reveal>
+          <Reveal className="lonely">
+            <Buddy species="cat" mood="sulking" size={84} />
+            <p><b>No friends yet?</b> <span className="muted">Your buddy will ask if it's not enough. Friends are free on every plan.</span></p>
+          </Reveal>
         </section>
 
         <section className="section">

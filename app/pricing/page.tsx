@@ -12,8 +12,9 @@ export const metadata: Metadata = {
 const faqs = [
   { q: "What counts towards the 25 free hours?", a: "Only time spent reading aloud with a Cracked Spine voice. Previews in the voice picker don't count, and neither do Apple voices or Personal Voice, which are always unlimited." },
   { q: "What happens when I run out?", a: "Read-aloud carries on with an Apple voice of your choice. Your Cracked Spine hours come back on the 1st of the month, or you can switch to Plus for unlimited." },
-  { q: "Why do Cracked Spine voices need a download?", a: "They run entirely on your iPhone, so books are never sent to a server and narration works offline. The voices are a one-time download of about 340 MB, and need an iPhone 12 or newer." },
   { q: "Are premium voices or making my own voice part of Plus?", a: "Not yet. They're what we're working on next, and we'll say clearly what they cost before they're available. Today, Plus is unlimited Cracked Spine voices." },
+  { q: "Do my friends need Plus?", a: "No. Friends and the leaderboard are free for everyone, on every plan." },
+  { q: "What can my friends see?", a: "Your name, username, and your totals: minutes read, books finished and your streak. Never the titles you're reading, your highlights or your notes." },
   { q: "Can I use books from Kindle or Audible?", a: "Cracked Spine opens DRM-free EPUB, PDF and text files. Books locked to another store's app can't be opened, but you can bring your reading history over from Kobo and Libby, and read your saved Instapaper articles." },
   { q: "How do I cancel?", a: "In the iPhone Settings app: tap your name, then Subscriptions, then Cracked Spine Plus. Cancel at least 24 hours before it renews and you keep Plus until the end of the period." },
 ];
