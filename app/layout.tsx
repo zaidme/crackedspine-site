@@ -26,15 +26,15 @@ export const viewport: Viewport = {
   themeColor: [{ media: "(prefers-color-scheme: light)", color: "#ffffff" }, { media: "(prefers-color-scheme: dark)", color: "#000000" }],
 };
 
-// Set the theme before paint: saved choice, else the system's.
-const themeScript = `try{var t=localStorage.getItem('theme');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t}catch(e){}`;
+// Set the theme before paint: saved choice, else the system's. ?still also turns off the intro animations (screenshots).
+const themeScript = `try{var t=localStorage.getItem('theme');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;if(/[?&]still/.test(location.search))document.documentElement.classList.add('still')}catch(e){}`;
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className={`${display.variable} ${sans.variable}`} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
-        <noscript><style>{`.reveal{opacity:1;transform:none}`}</style></noscript>
+        <noscript><style>{`.reveal{opacity:1;transform:none}.how-tabs{display:none}.how-panel[hidden]{display:grid}.how-panel+.how-panel{margin-top:72px}`}</style></noscript>
       </head>
       <body>
         <a href="#main" className="skip">Skip to content</a>

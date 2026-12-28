@@ -2,6 +2,8 @@ import Link from "next/link";
 import Buddy from "@/components/Buddy";
 import FocusWords from "@/components/FocusWords";
 import Reveal from "@/components/Reveal";
+import AppStoreBadge from "@/components/AppStoreBadge";
+import HowItWorks from "@/components/HowItWorks";
 import { site } from "@/lib/site";
 
 const jsonLd = {
@@ -27,13 +29,22 @@ export default function Home() {
       <section className="hero">
         <div className="hero-sky" aria-hidden />
         <div style={{ position: "relative" }}>
-          <div className="fade-in" style={{ animationDelay: "0.9s" }}><Buddy species="fox" mood="reading" className="hero-buddy" bob size={160} /></div>
-          <h1 className="display"><FocusWords text="Read the books you own, out loud." mark="loud" /></h1>
-          <p className="sub muted fade-in" style={{ animationDelay: "1.1s" }}>
-            An iPhone reader for your EPUBs, PDFs and text files, with lifelike narration, streaks, friends to race, and a small buddy in the margins.
+          <div className="definition">
+            <div className="fade-in" style={{ animationDelay: "1.1s" }}><Buddy species="fox" mood="reading" className="def-buddy" bob size={84} /></div>
+            <p className="def-head">
+              <dfn className="display"><FocusWords text="crack·ed spine" step={0.08} /></dfn>
+              <span className="def-say"><FocusWords text="/krakt spīn/" start={0.16} step={0.08} /></span>
+              <i className="def-pos"><FocusWords text="noun" start={0.3} /></i>
+            </p>
+            <p className="def-body"><FocusWords text="the crease a book gets from being loved." start={0.3} step={0.05} /></p>
+            <p className="def-tie"><FocusWords text="Every book you love should have one. Cracked Spine keeps you reading." start={0.6} step={0.035} /></p>
+          </div>
+          <h1 className="display"><FocusWords text="Read the books you own, out loud." start={0.95} step={0.1} mark="loud" /></h1>
+          <p className="sub muted fade-in" style={{ animationDelay: "1.5s" }}>
+            An iPhone reader for your EPUBs, PDFs and text files. It reads them aloud, counts every minute, and lets you race your friends.
           </p>
-          <div className="cta fade-in" style={{ animationDelay: "1.3s" }} id="get">
-            <span className="btn btn-primary" aria-disabled>Coming soon to the App Store</span>
+          <div className="cta fade-in" style={{ animationDelay: "1.7s" }} id="get">
+            <AppStoreBadge />
             <Link href="/pricing" className="btn btn-outline">See pricing</Link>
           </div>
         </div>
@@ -42,72 +53,13 @@ export default function Home() {
       <div className="wrap" id="features">
         <section className="section">
           <Reveal>
-            <p className="eyebrow">What it does</p>
-            <h2 className="display h2">Everything a reader wants, nothing in the way.</h2>
-            <p className="lede">The book is the hero. The rest of the app quietly keeps count, reads along, and gets out of your way.</p>
+            <p className="eyebrow">How it works</p>
+            <h2 className="display h2">Open a book. The rest keeps itself.</h2>
+            <p className="lede">Four things the app does for you, in the order you'll meet them.</p>
           </Reveal>
-
-          <div style={{ marginTop: 80 }}>
-            <Reveal className="feature">
-              <div>
-                <h3 className="display">A reader for files you own</h3>
-                <p>Open EPUB, PDF and plain text, DRM-free. Add books from Files, save articles from Instapaper, and bring your reading history over from Kobo and Libby.</p>
-                <ul>
-                  <li>Literata, Newsreader, Atkinson Hyperlegible or OpenDyslexic</li>
-                  <li>Highlights, bookmarks and collections</li>
-                  <li>Night warmth and page colours that stay readable</li>
-                </ul>
-              </div>
-              <div className="page-card" aria-hidden>
-                <Buddy species="cat" mood="reading" className="buddy-perch" />
-                <p className="eyebrow" style={{ margin: 0 }}>Chapter 3</p>
-                <p className="book">The house was quiet in the way only <span className="marker">old houses</span> are, as if it were listening for footsteps that had stopped coming years ago.</p>
-              </div>
-            </Reveal>
-
-            <Reveal className="feature flip">
-              <div>
-                <h3 className="display">Narration that sounds like a storyteller</h3>
-                <p>Cracked Spine voices are generated right on your iPhone, so they work offline and nothing you read leaves your phone. Every word lights up as it's spoken.</p>
-                <ul>
-                  <li>American and British storytellers</li>
-                  <li>{site.price.freeHours} free hours every month, unlimited with Plus</li>
-                  <li>Or use Apple voices and your own Personal Voice, free and unlimited</li>
-                </ul>
-              </div>
-              <div className="page-card" aria-hidden>
-                <p className="book"><span className="sentence">It was the kind of evening that asked for <span className="now">one</span> more chapter.</span> The lamp hummed, the tea went cold, and nobody minded.</p>
-                <div className="playbar">
-                  <span className="play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><rect x="5" y="4" width="5" height="16" rx="1.5"/><rect x="14" y="4" width="5" height="16" rx="1.5"/></svg></span>
-                  <div><b>Fable</b> · British storyteller<br /><span className="muted">Chapter 7 · 18 min left</span></div>
-                </div>
-              </div>
-            </Reveal>
-
-            <Reveal className="feature">
-              <div>
-                <h3 className="display">Stats that keep themselves</h3>
-                <p>Every minute in the reader counts on its own. Watch your streak grow, swipe from the chart to a calendar, and see the month fill in.</p>
-                <ul>
-                  <li>Streaks, minutes and books finished</li>
-                  <li>A 14-day chart and a month calendar</li>
-                  <li>Optional timelapse of your reading session</li>
-                </ul>
-              </div>
-              <div className="page-card" aria-hidden>
-                <div className="stat-row">
-                  <div className="tile" style={{ position: "relative" }}>
-                    <Buddy species="owl" mood="cheering" size={54} className="" />
-                    <b>12</b><span>day streak</span>
-                  </div>
-                  <div className="tile"><b>9h</b><span>this month</span></div>
-                  <div className="tile"><b>4</b><span>finished</span></div>
-                </div>
-                <div className="bars">{[30, 55, 20, 70, 45, 80, 60, 35, 90, 50, 65, 75, 40, 85].map((h, i) => <i key={i} style={{ height: `${h}%` }} />)}</div>
-              </div>
-            </Reveal>
-
-          </div>
+          <Reveal className="how-wrap">
+            <HowItWorks />
+          </Reveal>
         </section>
 
         <section className="section friends" id="friends">
@@ -184,7 +136,7 @@ export default function Home() {
         <section className="section">
           <div className="ready">
             <h2 className="display"><Buddy species="fox" mood="cheering" bob />Ready when you are.</h2>
-            <span className="btn btn-primary" aria-disabled>Coming soon to the App Store</span>
+            <AppStoreBadge />
           </div>
         </section>
       </div>

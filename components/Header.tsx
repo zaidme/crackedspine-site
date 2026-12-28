@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import ThemeToggle from "./ThemeToggle";
+import AppStoreBadge from "./AppStoreBadge";
 
 const links = [
   { href: "/", label: "Home" },
@@ -26,7 +27,7 @@ export default function Header() {
             </Link>
           ))}
           <ThemeToggle />
-          <Link href="/#get" className="btn btn-primary btn-small hide-sm">Get the app</Link>
+          <AppStoreBadge size="small" />
         </nav>
       </div>
     </header>

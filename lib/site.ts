@@ -7,5 +7,7 @@ export const site = {
   developer: "Pluck Software",
   email: "support@plucksoftware.com",
   updated: "December 28, 2026",
+  /** Empty until the app is live: the App Store badge shows "Coming soon" and doesn't navigate. */
+  appStoreUrl: "",
   price: { monthly: "$4.99", yearly: "$39.99", freeHours: 25 },
 };
