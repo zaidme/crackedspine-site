@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { site } from "@/lib/site";
 
+// Keep in step with supabase/migrations in the app repo.
 export const metadata: Metadata = {
   title: "Privacy policy",
   description: "What Cracked Spine collects (very little), where it's kept, and how to delete it.",
@@ -35,10 +36,13 @@ export default function Privacy() {
         <li><b>Email address</b>, used to send you a sign-in link</li>
         <li><b>Display name and username</b>, shown to your friends</li>
         <li><b>An account ID</b>, created automatically</li>
-        <li><b>Reading totals</b>: minutes read, books finished and your streak, shown on your friends' leaderboard</li>
+        <li><b>Reading totals</b>: minutes read, books finished and your streak, shown on your friends' leaderboard, and when you last read (a time our server records when your total goes up)</li>
+        <li><b>Live now</b>: while you're reading, the time you started and a "still reading" time that updates about once a minute, so friends can see you're reading right now. It's deleted when you stop. Turn it off with "Show friends when I'm reading" in the Friends menu.</li>
+        <li><b>Nudges</b>: who nudged whom, when, and when it was seen. Only the two of you can see a nudge.</li>
+        <li><b>Milestones and kudos</b>: when your totals show you finished a book or reached a 7, 30 or 100-day streak, our server notes the milestone, and friends can see it for 14 days and give kudos. Friends see how many kudos a milestone has; only you see who gave them.</li>
       </ul>
       <p>We never upload what you're reading: no titles, no text, no highlights. Only people you've added as friends can see your profile and totals. This data is hosted by our database provider, Supabase, which processes it on our behalf.</p>
-      <p><b>Deleting it:</b> in the app, open Friends, open the menu and tap Delete account. Your profile, friendships and totals are deleted from our servers straight away. You can also email us and we'll delete it for you.</p>
+      <p><b>Deleting it:</b> in the app, open Friends, open the menu and tap Delete account. Your profile, friendships, totals, live status, nudges, milestones and kudos are deleted from our servers straight away. You can also email us and we'll delete it for you.</p>
 
       <h2>When the app talks to other services</h2>
       <p>Only when you use the feature that needs it:</p>
